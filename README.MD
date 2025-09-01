@@ -20,8 +20,8 @@ Projectnya :
 
 ### To Do :
 
-- [x] Ikuti Tutorial Playlist
-- [ ] Set Up Vscode agar bisa Deploy secara sandbox
+- [x] Ikuti Tutorial Playlist [`Belajar Playlist`]
+  [x] Set Up Vscode agar bisa Deploy secara sandbox [`Belajar Connect To Localhost`]
 - [ ] Buat project sederhana + sampe FE nya
 - [ ] Buat project Voting tanpa enkripsi + sampe FE nya
 - [ ] Buat project Voting dengan enkripsi + sampe FE nya
